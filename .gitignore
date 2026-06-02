@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Xcode / Swift Playground user data
+*.xcuserstate
+*.xctimeline
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
